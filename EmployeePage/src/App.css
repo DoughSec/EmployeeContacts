@@ -1,0 +1,178 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#root {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  height: 100vh;
+  border: 2px solid gray;
+  overflow: hidden;
+}
+
+p {
+  color: gray;
+}
+
+.Home {
+  width: 50%;
+  height: 100vh;
+  border-right: 2px solid gray;
+  padding: 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.Employee {
+  width: 50%;
+  height: 100vh;
+  padding: 10px;
+  overflow-y: auto;
+}
+
+.home-header {
+  border-bottom: 2px solid #00bcd4;
+  padding: 15px 10px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.home-header h1 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.home-search {
+  padding: 10px;
+  border-bottom: 2px solid #00bcd4;
+  flex-shrink: 0;
+}
+
+.home-search input {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.home-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 10px;
+}
+
+#item {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 15px;
+  margin: 5px 0;
+  border: 2px solid red;
+  border-radius: 5px;
+  cursor: pointer;
+  gap: 15px;
+  flex: 1;
+  min-height: 100px;
+}
+
+#item:hover {
+  background-color: #f0f0f0;
+}
+
+.item-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #d4956e;
+  flex-shrink: 0;
+}
+
+#item h3 {
+  margin: 0;
+  font-size: 14px;
+}
+
+#item p {
+  margin: 0;
+  font-size: 12px;
+}
+
+.item-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.employee-header {
+  border: 1px solid gray;
+  padding: 15px;
+  margin-bottom: 0;
+  border-radius: 5px 5px 0 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.employee-header h1 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.employee-card {
+  border: 1px solid gray;
+  border-radius: 0 0 5px 5px;
+  overflow: hidden;
+}
+
+.employee-info {
+  padding: 20px;
+  display: flex;
+  gap: 15px;
+  border-bottom: 1px solid gray;
+}
+
+.employee-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: #d4956e;
+  flex-shrink: 0;
+}
+
+.employee-details h2 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.employee-details p {
+  margin: 5px 0 0 0;
+  font-size: 12px;
+}
+
+.employee-contact {
+  display: flex;
+  align-items: center;
+  padding: 15px 20px;
+  border-bottom: 1px solid gray;
+  justify-content: space-between;
+}
+
+.employee-contact:last-child {
+  border-bottom: none;
+}
+
+.employee-contact h3 {
+  margin: 0;
+  font-size: 14px;
+}
+
+.employee-contact p {
+  margin: 0;
+  font-size: 12px;
+}
+
+.contact-arrow {
+  color: gray;
+  font-size: 18px;
+}
